@@ -1,0 +1,5 @@
+{
+  "name": "HF-GraphTrainer",
+  "description": "A ComfyUI-style node-based editor for fine-tuning LLMs using Hugging Face Skills. Visually design training workflows (SFT, DPO, GRPO) and generate execution scripts powered by AI.",
+  "requestFramePermissions": []
+}
